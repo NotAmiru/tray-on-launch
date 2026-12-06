@@ -1,0 +1,16 @@
+[plugin]
+id = "tray-on-launch"
+name = "Tray on Launch"
+version = "1.0.0"
+author = "NotAmiru"
+description = "Sends Steam to the tray when a game starts, and optionally brings it back when the game closes."
+
+[backend]
+entry = "backend/main.lua"
+sources = ["backend/**/*.lua"]
+
+[frontend]
+entry = "frontend/index.tsx"
+
+[compiler]
+output_path = "auto"
